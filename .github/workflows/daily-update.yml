@@ -2,7 +2,7 @@ name: Daily Binance Klines Update
 
 on:
   schedule:
-    # Run daily at 01:00 UTC
+    # Run daily at 01:00 UTC (after previous day data is fully available)
     - cron: '0 1 * * *'
   workflow_dispatch:  # Allow manual trigger
 
